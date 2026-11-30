@@ -32,7 +32,7 @@ unsigned long lastPress = 0;
 void setup() {
   pinMode(BUTTON_PIN, INPUT_PULLUP);
   Serial.begin(9600);
-  Serial.println("MARIO KART COIN COUNTER");
+  Serial.println("MUSHROOM COIN COUNTER");
   Serial.println("Press the button to earn coins!");
   Serial.print("COINS: ");
   Serial.println(coins);
@@ -61,6 +61,6 @@ void coinDing() {
 void itemBox() {
   tone(BUZZER_PIN, 523, 120); delay(130);  // C5
   tone(BUZZER_PIN, 659, 120); delay(130);  // E5
-  tone(BUZZER_PIN, 784, 250); delay(260);  // G5
+  tone(BUZZER_PIN, 784, 250); delay(520);  // G5
   Serial.println("*** ITEM BOX! ***");
 }

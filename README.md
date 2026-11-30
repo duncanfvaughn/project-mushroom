@@ -1,2 +1,4 @@
 # project-mushroom
-A custom Mario Kart-themed bike computer
+
+A custom mushroom-themed bike computer inspired by [Seth Alvo's mushroom mode](https://www.youtube.com/watch?v=ydJ1536Uhtc)
+
