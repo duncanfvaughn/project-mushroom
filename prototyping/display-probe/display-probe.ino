@@ -67,8 +67,4 @@ void loop() {
     allOff();
     for (uint8_t s = 0; s < 8; s++) digitalWrite(SEG_PINS[s], segOn());
     digitalWrite(DIGIT_PINS[d], digOn());
-    Serial.print("Digit should be: ");
-    Serial.println(d + 1);
-    delay(1000);
-  }
-}
+    Serial.print("Digit should be: ");8y6luihuutjuhgftyrfuydutyyufduncanbbbnhhyrg57
